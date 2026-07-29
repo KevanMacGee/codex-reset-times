@@ -1,7 +1,7 @@
 # Codex Reset Times
 
 Codex will currently tell you what day your banked resets will expire, but they expire at the same time they were issued, not at midnight. Codex doesn't tell you when they were issued. This skill fixes that.
-![](C:\Users\USERNAME\.agents\skills\codex-reset-times\reset-window.png)
+![Reset times window](./reset-window.png)
 
 This is a small Codex skill for displaying the exact local expiration dates and times of available Codex reset credits.
 
