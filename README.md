@@ -16,7 +16,7 @@ Codex normally shows the expiration date in the app but not the specific time of
 
 ## Security
 
-This repo **does not*** contain any of your secrets, it reads the existing secrets on your PC. The script reads the existing local Codex authentication file at runtime. 
+This repo **does not** contain any of your secrets, it reads the existing secrets on your PC. The script reads the existing local Codex authentication file at runtime. 
 
 It does not:
 
