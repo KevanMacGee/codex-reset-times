@@ -1,7 +1,8 @@
 # Codex Reset Times
 
 Codex will currently tell you what day your banked resets will expire, but they expire at the same time they were issued, not at midnight. Codex doesn't tell you when they were issued. This skill fixes that.
-![Reset times window](./reset-window.png)
+
+![Reset times window](reset-window.png)
 
 This is a small Codex skill for displaying the exact local expiration dates and times of available Codex reset credits.
 
@@ -16,7 +17,7 @@ Codex normally shows the expiration date in the app but not the specific time of
 
 ## Security
 
-This repo **does not** contain any of your secrets, it reads the existing secrets on your PC. The script reads the existing local Codex authentication file at runtime. 
+This repo **does not** contain any of your secrets, it reads the existing secrets on your PC. The script reads the existing local Codex authentication file at runtime.
 
 It does not:
 
@@ -28,7 +29,7 @@ Do not add your `.codex/auth.json` file or any copied authentication information
 
 ## Note
 
-This works as of July 29th, 2026. Updates to Codex by OpenAI have have the potential to beak it. But I use this frequently so a fix should be forthcoming.
+This works as of July 29th, 2026. Updates to Codex by OpenAI have the potential to break it. But I use this frequently so a fix should be forthcoming.
 
 ## Installation
 
@@ -58,5 +59,3 @@ $codex-reset-times
 ```
 
 It will display the number of available reset credits along with their granted and expiration times in your local time zone.
-
-## 
