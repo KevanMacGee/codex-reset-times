@@ -1,3 +1,5 @@
+### Update: Within about 48 hours of me making this, OpenAI added the time to the settings in Codex, so this is obsolete. I'd like to think they copied me. You're welcome.
+
 # Codex Reset Times
 
 Codex will currently tell you what day your banked resets will expire, but they expire at the same time they were issued, not at midnight. Codex doesn't tell you when they were issued. This skill fixes that.
